@@ -1,7 +1,7 @@
 version = 1
 
 [[annotations]]
-path = ["README.md", "docs/*.md", "AUTHORS", "NOTICE", ".gitignore", "SECURITY.md", "CONTRIBUTING.md", "CHANGELOG.md"]
+path = ["README.md", "docs/*.md", "AUTHORS", "NOTICE", ".gitignore", ".gitattributes", "SECURITY.md", "CONTRIBUTING.md", "CHANGELOG.md"]
 SPDX-FileCopyrightText = "nirapod-sha2 contributors"
 SPDX-License-Identifier = "Apache-2.0"
 

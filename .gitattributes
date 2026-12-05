@@ -1,0 +1,4 @@
+# EasyCrypt theories. eC uses the .ec extension too, so name the language
+# for GitHub rather than leave it to detection.
+*.ec  linguist-language=EasyCrypt
+*.eca linguist-language=EasyCrypt
