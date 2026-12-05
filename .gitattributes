@@ -1,4 +1,3 @@
-# EasyCrypt theories. eC uses the .ec extension too, so name the language
-# for GitHub rather than leave it to detection.
-*.ec  linguist-language=EasyCrypt
+# EasyCrypt abstract theories. GitHub detects .ec files as EasyCrypt by
+# itself, but has no .eca extension for the language.
 *.eca linguist-language=EasyCrypt
